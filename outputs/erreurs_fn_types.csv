@@ -1,0 +1,11 @@
+attack_type,count
+pod,2
+land,2
+spy,2
+satan,2
+portsweep,2
+nmap,1
+multihop,1
+back,1
+rootkit,1
+warezclient,1

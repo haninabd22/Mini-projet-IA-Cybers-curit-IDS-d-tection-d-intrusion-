@@ -1,0 +1,22 @@
+{
+  "n_lignes": 125973,
+  "n_colonnes": 44,
+  "n_features_final": 56,
+  "taux_attaque": 0.4654171925730117,
+  "variance_nulle": [
+    "num_outbound_cmds"
+  ],
+  "redondantes": [
+    "num_root",
+    "srv_serror_rate",
+    "srv_rerror_rate",
+    "dst_host_serror_rate",
+    "dst_host_srv_serror_rate",
+    "dst_host_srv_rerror_rate",
+    "flag_S0"
+  ],
+  "meilleur_modele": "Random Forest",
+  "objectif_atteint": true,
+  "fn": 15,
+  "fp": 6
+}
